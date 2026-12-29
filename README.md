@@ -1,7 +1,7 @@
-# Hi, I'm Pritam 👋
+# Hi, I'm Pritam
 
-AI Engineer 
-🎓 Computer Science Graduate @ AGH
+AI Engineer working on Distributed and personal AI systems.
+Computer Science @ AGH. [Olace](https://github.com/Olace-app/olace).
 
 ---
 
