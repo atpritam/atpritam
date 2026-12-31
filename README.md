@@ -1,7 +1,7 @@
 # Hi, I'm Pritam<br>
 
 AI Engineer working on Distributed and personal AI systems.<br>
-Computer Science @ AGH. [Olace](https://github.com/Olace-app/olace).
+Computer Science @ AGH. Check out [Olace](https://github.com/Olace-app/olace).
 
 ---
 
